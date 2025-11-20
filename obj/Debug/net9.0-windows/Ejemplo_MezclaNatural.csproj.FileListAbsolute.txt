@@ -1,0 +1,32 @@
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.exe
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.deps.json
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.runtimeconfig.json
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.dll
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.pdb
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.Form1.resources
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.csproj.GenerateResource.cache
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.AssemblyInfoInputs.cache
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.AssemblyInfo.cs
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.csproj.CoreCompileInputs.cache
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.dll
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\refint\Ejemplo_MezclaNatural.dll
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.pdb
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.genruntimeconfig.cache
+C:\Users\TANIA ABIGAIL\source\repos\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\ref\Ejemplo_MezclaNatural.dll
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.exe
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.deps.json
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.runtimeconfig.json
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.dll
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\bin\Debug\net9.0-windows\Ejemplo_MezclaNatural.pdb
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.Form1.resources
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.csproj.GenerateResource.cache
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.AssemblyInfoInputs.cache
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.AssemblyInfo.cs
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.csproj.CoreCompileInputs.cache
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.dll
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\refint\Ejemplo_MezclaNatural.dll
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.pdb
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\Ejemplo_MezclaNatural.genruntimeconfig.cache
+E:\Ejemplo_MezclaNatural\Ejemplo_MezclaNatural\obj\Debug\net9.0-windows\ref\Ejemplo_MezclaNatural.dll
